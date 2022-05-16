@@ -1,0 +1,2 @@
+Welcome to the marycaso wiki!
+Mary NFTs are the result of 18 years of effort in the art world, and these NFTs are not ordinary NFTs, but they are prepared by taking advantage of the elements of nature and cause your peace of mind. Wait for the rest of the attractive NFTs.
